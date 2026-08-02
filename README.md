@@ -11,7 +11,7 @@
 | Русский | [docs/ru/overview.md](docs/ru/overview.md) |
 | English | [docs/en/overview.md](docs/en/overview.md) |
 
-Русский — источник правды; `docs/en/` зеркалит те же пути.
+Русский — основной источник; `docs/en/` — автоматический перевод.
 
 ## Примеры
 
